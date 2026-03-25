@@ -101,6 +101,7 @@
 
 ;; Always try to indent on tab
 (setq tab-always-indent t)
+(setq electric-indent-mode nil)
 
 ;; The C++ mode I'm used to
 (setq c-default-style "cc-mode")
